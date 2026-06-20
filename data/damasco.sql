@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Servidor: localhost:3306
--- Tiempo de generación: 13-06-2026 a las 00:00:54
+-- Tiempo de generación: 20-06-2026 a las 11:55:30
 -- Versión del servidor: 8.0.30
 -- Versión de PHP: 8.2.18
 
@@ -63,7 +63,8 @@ CREATE TABLE `categorias` (
 INSERT INTO `categorias` (`id`, `idestatus`, `nombre`, `descripcion`) VALUES
 (1, 1, 'Tecnología', ''),
 (2, 1, 'Hogar & Decoración', 'Mobiliario, Textil, Menaje y Utensilios de Cocina (No eléctricos)'),
-(3, 1, 'Maquinaria & Línea Blanca', 'Equipos grandes y pequeños de funcionamiento eléctrico');
+(3, 1, 'Maquinaria & Línea Blanca', 'Equipos grandes y pequeños de funcionamiento eléctrico'),
+(6, 1, 'Alimentos', 'Alimentos descripción');
 
 -- --------------------------------------------------------
 
@@ -82,7 +83,8 @@ CREATE TABLE `dolar` (
 --
 
 INSERT INTO `dolar` (`id`, `fecha`, `monto`) VALUES
-(1, '2025-11-26', 243.57);
+(1, '2025-11-26', 243.57),
+(2, '2023-03-19', 607.39);
 
 -- --------------------------------------------------------
 
@@ -148,128 +150,23 @@ CREATE TABLE `items_pedido` (
 --
 
 INSERT INTO `items_pedido` (`id`, `pedido_id`, `producto_id`, `cantidad`, `precio_unitario`) VALUES
-(2, 1, 5, 1, 5000.00),
-(4, 2, 2, 1, 375.00),
-(5, 3, 3, 2, 47.00),
-(6, 4, 4, 1, 72.00),
-(7, 4, 5, 1, 51.00),
-(14, 11, 10, 1, 45.00),
-(15, 12, 11, 2, 55.00),
-(16, 13, 12, 1, 484.00),
-(17, 14, 13, 1, 52.00),
-(18, 14, 14, 1, 42.00),
-(19, 15, 15, 1, 20.00),
-(25, 28, 21, 1, 430.00),
-(26, 29, 22, 1, 449.00),
-(27, 30, 23, 1, 130.00),
-(28, 32, 1, 2, 42.00),
-(29, 33, 2, 1, 375.00),
-(30, 34, 3, 2, 47.00),
-(31, 35, 4, 1, 72.00),
-(32, 35, 5, 1, 51.00),
-(34, 33, 65, 1, 90.00),
-(35, 34, 66, 1, 152.00),
-(36, 35, 91, 1, 369.00),
-(39, 42, 10, 1, 45.00),
-(40, 43, 11, 2, 55.00),
-(41, 44, 12, 1, 484.00),
-(42, 45, 13, 1, 52.00),
-(43, 45, 14, 1, 42.00),
-(44, 46, 15, 1, 20.00),
-(45, 44, 16, 1, 513.00),
-(46, 45, 17, 1, 309.00),
-(47, 46, 18, 1, 137.00),
-(50, 59, 21, 1, 430.00),
-(51, 60, 22, 1, 449.00),
-(52, 61, 23, 1, 130.00),
-(53, 63, 15, 2, 62.75),
-(54, 63, 42, 1, 62.75),
-(55, 64, 87, 1, 89.99),
-(56, 64, 123, 1, 0.00),
-(57, 65, 56, 3, 78.25),
-(58, 65, 189, 1, 78.25),
-(59, 66, 234, 1, 56.25),
-(60, 67, 321, 2, 89.45),
-(61, 67, 45, 1, 89.45),
-(62, 68, 78, 1, 115.20),
-(63, 68, 156, 2, 115.20),
-(64, 68, 290, 1, 115.20),
-(65, 69, 23, 2, 33.90),
-(66, 70, 67, 1, 156.25),
-(67, 71, 145, 1, 89.50),
-(68, 72, 278, 3, 75.25),
-(69, 73, 34, 1, 112.30),
-(70, 73, 89, 1, 112.30),
-(71, 74, 156, 2, 94.99),
-(72, 74, 267, 1, 94.99),
-(73, 75, 45, 1, 78.45),
-(74, 75, 123, 2, 78.45),
-(75, 76, 89, 1, 145.60),
-(76, 77, 167, 1, 99.99),
-(77, 78, 234, 2, 133.90),
-(78, 78, 56, 1, 133.90),
-(79, 79, 321, 1, 56.25),
-(80, 80, 45, 2, 89.45),
-(81, 80, 78, 1, 89.45),
-(82, 81, 189, 1, 89.75),
-(83, 82, 290, 1, 134.50),
-(84, 83, 123, 1, 156.12),
-(85, 83, 156, 1, 156.12),
-(86, 84, 34, 1, 67.89),
-(87, 85, 278, 1, 189.45),
-(88, 86, 45, 1, 123.60),
-(89, 87, 156, 1, 56.75),
-(90, 88, 234, 1, 234.90),
-(91, 89, 321, 2, 89.12),
-(92, 90, 78, 1, 89.99),
-(93, 91, 189, 2, 78.15),
-(94, 92, 290, 1, 67.45),
-(95, 93, 15, 1, 89.50),
-(96, 94, 42, 2, 78.37),
-(97, 95, 56, 1, 234.25),
-(98, 96, 67, 1, 67.89),
-(99, 97, 78, 3, 63.33),
-(100, 98, 89, 1, 123.45),
-(101, 99, 123, 2, 39.45),
-(102, 100, 156, 1, 145.60),
-(103, 101, 189, 1, 89.75),
-(104, 102, 234, 2, 56.15),
-(105, 103, 290, 1, 267.80),
-(106, 103, 321, 1, 267.80),
-(107, 93, 15, 1, 89.50),
-(108, 94, 42, 1, 78.37),
-(109, 65, 56, 2, 78.25),
-(110, 78, 56, 1, 133.90),
-(111, 95, 56, 1, 234.25),
-(112, 68, 78, 1, 115.20),
-(113, 80, 78, 1, 89.45),
-(114, 90, 78, 1, 89.99),
-(115, 97, 78, 2, 63.33),
-(116, 64, 123, 1, 0.00),
-(117, 75, 123, 1, 78.45),
-(118, 83, 123, 1, 156.12),
-(119, 99, 123, 1, 39.45),
-(120, 68, 156, 1, 115.20),
-(121, 74, 156, 1, 94.99),
-(122, 83, 156, 1, 156.12),
-(123, 87, 156, 1, 56.75),
-(124, 100, 156, 1, 145.60),
-(125, 65, 189, 1, 78.25),
-(126, 81, 189, 1, 89.75),
-(127, 91, 189, 1, 78.15),
-(128, 101, 189, 1, 89.75),
-(129, 66, 234, 1, 56.25),
-(130, 78, 234, 1, 133.90),
-(131, 88, 234, 1, 234.90),
-(132, 102, 234, 1, 56.15),
-(133, 68, 290, 1, 115.20),
-(134, 82, 290, 1, 134.50),
-(135, 92, 290, 1, 67.45),
-(136, 103, 290, 1, 267.80),
-(137, 67, 321, 1, 89.45),
-(138, 79, 321, 1, 56.25),
-(139, 89, 321, 1, 89.12),
-(140, 103, 321, 1, 267.80);
+(15, 111, 66, 1, 152.00),
+(16, 111, 65, 1, 90.00),
+(17, 112, 5, 1, 51.00),
+(18, 113, 5, 1, 51.00),
+(19, 114, 7, 1, 30.00),
+(20, 115, 3, 1, 47.00),
+(21, 115, 11, 3, 55.00),
+(22, 115, 13, 1, 52.00),
+(23, 115, 14, 2, 42.00),
+(24, 116, 106, 1, 27.00),
+(25, 116, 204, 1, 61.00),
+(26, 116, 219, 1, 251.00),
+(27, 116, 368, 1, 598.00),
+(28, 116, 382, 1, 308.00),
+(29, 116, 1, 1, 42.00),
+(30, 116, 3, 1, 47.00),
+(31, 116, 23, 1, 130.00);
 
 -- --------------------------------------------------------
 
@@ -337,6 +234,7 @@ CREATE TABLE `pedidos` (
   `estado` enum('pendiente','pagado','enviado','entregado','cancelado') DEFAULT 'pendiente',
   `direccion_envio` text,
   `metodo_pago` varchar(50) DEFAULT NULL,
+  `numero_referencia` varchar(100) DEFAULT NULL,
   `tasa_dolar_usada` decimal(10,4) DEFAULT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb3;
 
@@ -344,74 +242,13 @@ CREATE TABLE `pedidos` (
 -- Volcado de datos para la tabla `pedidos`
 --
 
-INSERT INTO `pedidos` (`id`, `usuario_id`, `fecha_pedido`, `total`, `estado`, `direccion_envio`, `metodo_pago`, `tasa_dolar_usada`) VALUES
-(1, 1, '2025-11-26 18:18:34', 15000.00, 'pagado', 'Av. Siempre Viva 123, Caracas', 'transferencia', 243.5700),
-(2, 2, '2025-11-26 18:33:42', 375.00, 'enviado', 'Calle Miranda 123, Maracay', 'zelle', 243.5700),
-(3, 3, '2025-11-26 18:33:42', 94.00, 'entregado', 'Urb. Los Olivos, Valencia', 'efectivo', 243.5700),
-(4, 4, '2025-11-26 18:33:42', 123.00, 'pagado', 'Av. Bolívar, Barquisimeto', 'transferencia', 243.5700),
-(11, 1, '2025-11-26 18:33:43', 45.00, 'pagado', 'Caracas', 'transferencia', 243.5700),
-(12, 2, '2025-11-26 18:33:43', 110.00, 'enviado', 'Maracay', 'zelle', 243.5700),
-(13, 3, '2025-11-26 18:33:43', 484.00, 'entregado', 'Valencia', 'efectivo', 243.5700),
-(14, 4, '2025-11-26 18:33:43', 104.00, 'pagado', 'Barquisimeto', 'transferencia', 243.5700),
-(15, 5, '2025-11-26 18:33:43', 20.00, 'pendiente', 'Puerto Ordaz', 'zelle', 243.5700),
-(28, 1, '2025-11-26 18:33:43', 430.00, 'pagado', 'Caracas', 'transferencia', 243.5700),
-(29, 2, '2025-11-26 18:33:43', 449.00, 'enviado', 'Maracay', 'zelle', 243.5700),
-(30, 3, '2025-11-26 18:33:43', 130.00, 'entregado', 'Valencia', 'efectivo', 243.5700),
-(31, 4, '2025-11-26 18:33:43', 35.00, 'pagado', 'Barquisimeto', 'transferencia', 243.5700),
-(32, 1, '2025-11-26 18:34:39', 84.00, 'pagado', 'Av. Libertador, Caracas', 'transferencia', 243.5700),
-(33, 2, '2025-11-26 18:34:39', 375.00, 'enviado', 'Calle Miranda 123, Maracay', 'zelle', 243.5700),
-(34, 3, '2025-11-26 18:34:39', 94.00, 'entregado', 'Urb. Los Olivos, Valencia', 'efectivo', 243.5700),
-(35, 4, '2025-11-26 18:34:39', 123.00, 'pagado', 'Av. Bolívar, Barquisimeto', 'transferencia', 243.5700),
-(42, 1, '2025-11-26 18:34:39', 45.00, 'pagado', 'Caracas', 'transferencia', 243.5700),
-(43, 2, '2025-11-26 18:34:39', 110.00, 'enviado', 'Maracay', 'zelle', 243.5700),
-(44, 3, '2025-11-26 18:34:39', 484.00, 'entregado', 'Valencia', 'efectivo', 243.5700),
-(45, 4, '2025-11-26 18:34:39', 104.00, 'pagado', 'Barquisimeto', 'transferencia', 243.5700),
-(46, 5, '2025-11-26 18:34:39', 20.00, 'pendiente', 'Puerto Ordaz', 'zelle', 243.5700),
-(59, 1, '2025-11-26 18:34:39', 430.00, 'pagado', 'Caracas', 'transferencia', 243.5700),
-(60, 2, '2025-11-26 18:34:39', 449.00, 'enviado', 'Maracay', 'zelle', 243.5700),
-(61, 3, '2025-11-26 18:34:39', 130.00, 'entregado', 'Valencia', 'efectivo', 243.5700),
-(62, 4, '2025-11-26 18:34:39', 35.00, 'pagado', 'Barquisimeto', 'transferencia', 243.5700),
-(63, 1, '2025-12-01 13:15:22', 125.50, 'pagado', 'Av. Libertador, Caracas', 'transferencia', 248.7500),
-(64, 2, '2025-12-01 15:30:45', 89.99, 'enviado', 'Calle Miranda 45, Maracay', 'zelle', 248.7500),
-(65, 3, '2025-12-01 18:22:10', 234.75, 'entregado', 'Urb. Los Olivos, Valencia', 'efectivo', 248.7500),
-(66, 4, '2025-12-01 20:45:33', 56.25, 'pagado', 'Av. Lara, Barquisimeto', 'transferencia', 248.7500),
-(67, 5, '2025-12-01 22:10:15', 178.90, 'pendiente', 'Calle Orinoco, Puerto Ordaz', 'zelle', 248.7500),
-(68, 1, '2025-12-02 00:05:42', 345.60, 'pagado', 'Av. Bolívar, Caracas', 'transferencia', 248.7500),
-(69, 2, '2025-12-02 12:45:18', 67.80, 'enviado', 'Av. Aragua, Maracay', 'zelle', 249.1000),
-(70, 3, '2025-12-02 14:20:55', 156.25, 'entregado', 'Calle Carabobo, Valencia', 'efectivo', 249.1000),
-(71, 4, '2025-12-02 16:15:30', 89.50, 'pagado', 'Urb. Las Acacias, Barquisimeto', 'transferencia', 249.1000),
-(72, 5, '2025-12-02 17:40:22', 225.75, 'pendiente', 'Av. Guayana, Puerto Ordaz', 'zelle', 249.1000),
-(73, 1, '2025-12-02 19:55:10', 112.30, 'pagado', 'Plaza Venezuela, Caracas', 'transferencia', 249.1000),
-(74, 2, '2025-12-02 21:30:45', 189.99, 'enviado', 'Centro Comercial Metropolis, Maracay', 'zelle', 249.1000),
-(75, 3, '2025-12-02 23:20:15', 78.45, 'entregado', 'Urb. La Viña, Valencia', 'efectivo', 249.1000),
-(76, 4, '2025-12-03 13:30:25', 145.60, 'pagado', 'Av. Rotaria, Barquisimeto', 'transferencia', 250.3000),
-(77, 5, '2025-12-03 15:45:40', 99.99, 'pendiente', 'Calle Los Mangos, Puerto Ordaz', 'zelle', 250.3000),
-(78, 1, '2025-12-03 17:20:55', 267.80, 'pagado', 'El Rosal, Caracas', 'transferencia', 250.3000),
-(79, 2, '2025-12-03 18:35:20', 56.25, 'enviado', 'Av. Las Delicias, Maracay', 'zelle', 250.3000),
-(80, 3, '2025-12-03 20:10:45', 178.90, 'entregado', 'Urb. Prebo, Valencia', 'efectivo', 250.3000),
-(81, 4, '2025-12-03 22:25:30', 89.75, 'pagado', 'Centro Comercial Las Trinitarias, Barquisimeto', 'transferencia', 250.3000),
-(82, 5, '2025-12-04 00:40:15', 134.50, 'cancelado', 'Av. Ciudad Bolívar, Puerto Ordaz', 'zelle', 250.3000),
-(83, 1, '2025-12-04 01:55:05', 312.25, 'pagado', 'La Candelaria, Caracas', 'transferencia', 250.3000),
-(84, 2, '2025-12-04 12:15:35', 67.89, 'enviado', 'Urb. Santa Rosa, Maracay', 'zelle', 251.5000),
-(85, 3, '2025-12-04 14:30:50', 189.45, 'entregado', 'Av. Cedeño, Valencia', 'efectivo', 251.5000),
-(86, 4, '2025-12-04 16:45:15', 123.60, 'pagado', 'Calle 20, Barquisimeto', 'transferencia', 251.5000),
-(87, 5, '2025-12-04 18:20:40', 56.75, 'pendiente', 'Urb. Villa Asia, Puerto Ordaz', 'zelle', 251.5000),
-(88, 1, '2025-12-04 20:35:25', 234.90, 'pagado', 'Chacao, Caracas', 'transferencia', 251.5000),
-(89, 2, '2025-12-04 22:50:10', 178.25, 'enviado', 'Av. Universidad, Maracay', 'zelle', 251.5000),
-(90, 3, '2025-12-05 00:05:55', 89.99, 'entregado', 'Urb. Trigal Norte, Valencia', 'efectivo', 251.5000),
-(91, 4, '2025-12-05 01:20:30', 156.30, 'pagado', 'Av. Libertador, Barquisimeto', 'transferencia', 251.5000),
-(92, 5, '2025-12-05 02:35:45', 67.45, 'cancelado', 'Calle Caroní, Puerto Ordaz', 'zelle', 251.5000),
-(93, 1, '2025-12-05 12:45:10', 89.50, 'pagado', 'Altamira, Caracas', 'transferencia', 252.8000),
-(94, 2, '2025-12-05 14:20:35', 156.75, 'enviado', 'Urb. La Floresta, Maracay', 'zelle', 252.8000),
-(95, 3, '2025-12-05 15:55:20', 234.25, 'entregado', 'Av. Bolívar Norte, Valencia', 'efectivo', 252.8000),
-(96, 4, '2025-12-05 17:30:45', 67.89, 'pagado', 'Urb. El Obelisco, Barquisimeto', 'transferencia', 252.8000),
-(97, 5, '2025-12-05 19:05:30', 189.99, 'pendiente', 'Av. Atlántico, Puerto Ordaz', 'zelle', 252.8000),
-(98, 1, '2025-12-05 20:40:15', 123.45, 'pagado', 'Los Palos Grandes, Caracas', 'transferencia', 252.8000),
-(99, 2, '2025-12-05 22:15:50', 78.90, 'enviado', 'Centro Comercial Sambil, Maracay', 'zelle', 252.8000),
-(100, 3, '2025-12-05 23:50:25', 145.60, 'entregado', 'Urb. La Isabelica, Valencia', 'efectivo', 252.8000),
-(101, 4, '2025-12-06 01:25:40', 89.75, 'pagado', 'Av. Morán, Barquisimeto', 'transferencia', 252.8000),
-(102, 5, '2025-12-06 02:00:15', 112.30, 'pendiente', 'Calle Piar, Puerto Ordaz', 'zelle', 252.8000),
-(103, 1, '2025-12-06 03:35:55', 267.80, 'pagado', 'San Bernardino, Caracas', 'transferencia', 252.8000);
+INSERT INTO `pedidos` (`id`, `usuario_id`, `fecha_pedido`, `total`, `estado`, `direccion_envio`, `metodo_pago`, `numero_referencia`, `tasa_dolar_usada`) VALUES
+(111, 4, '2026-06-19 00:19:10', 242.00, 'pagado', 'San diego', 'Pago Movil', '121221212', 36.5000),
+(112, 4, '2026-06-19 15:14:24', 51.00, 'pagado', 'San diego', 'Pago Movil', '123456789', 36.5000),
+(113, 4, '2026-06-19 15:16:49', 51.00, 'pagado', 'San diego', 'Pago Movil', '123456789', 36.5000),
+(114, 4, '2026-06-19 15:20:12', 30.00, 'pagado', 'san diego', 'Pago Movil', '1255212', 607.3900),
+(115, 4, '2026-06-19 15:20:37', 348.00, 'pagado', 'san diego', 'Pago Movil', '1255212', 607.3900),
+(116, 4, '2026-06-19 18:23:14', 1464.00, 'pagado', 'Ar sistema', 'Transferencia', '98653225', 607.3900);
 
 -- --------------------------------------------------------
 
@@ -997,13 +834,13 @@ ALTER TABLE `carritos`
 -- AUTO_INCREMENT de la tabla `categorias`
 --
 ALTER TABLE `categorias`
-  MODIFY `id` int NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=6;
+  MODIFY `id` int NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=7;
 
 --
 -- AUTO_INCREMENT de la tabla `dolar`
 --
 ALTER TABLE `dolar`
-  MODIFY `id` int NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2;
+  MODIFY `id` int NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
 
 --
 -- AUTO_INCREMENT de la tabla `estatus`
@@ -1021,7 +858,7 @@ ALTER TABLE `items_carrito`
 -- AUTO_INCREMENT de la tabla `items_pedido`
 --
 ALTER TABLE `items_pedido`
-  MODIFY `id` int NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=141;
+  MODIFY `id` int NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=32;
 
 --
 -- AUTO_INCREMENT de la tabla `marcas`
@@ -1033,7 +870,7 @@ ALTER TABLE `marcas`
 -- AUTO_INCREMENT de la tabla `pedidos`
 --
 ALTER TABLE `pedidos`
-  MODIFY `id` int NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=104;
+  MODIFY `id` int NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=117;
 
 --
 -- AUTO_INCREMENT de la tabla `productos`
